@@ -1,8 +1,7 @@
 # Must Haves:
 -Pong online (websockets)
--Pong nice designed (Fleisch vs. Gemüse)
-
+-Backend (Rangliste, Account, Vergleich,...)
 # Nice 2 Have:
 1. Mobile-Anpassung (Cordova, mit Buttons)
-2. Backend (Rangliste, Account, Vergleich,...)
+2. Pong nice designed (Fleisch vs. Gemüse)
 
